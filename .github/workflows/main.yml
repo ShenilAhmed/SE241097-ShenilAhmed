@@ -1,7 +1,7 @@
 
 name: Student Introduction CI Pipeline
 
-on:
+'on':
   push:
     branches:
       - main
@@ -26,4 +26,3 @@ jobs:
           echo "Student: Shenil Ahmed"
           echo "Roll Number: SE241097"
           echo "CI Pipeline completed successfully!"
-          
